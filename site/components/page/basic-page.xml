@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<content-type>
+    <form>
+        <field-group>
+            <field type="input" localizable="true">
+                <name>title</name>
+                <label>页面标题</label>
+                <desc>页面的主要标题</desc>
+            </field>
+        </field-group>
+
+        <field-group>
+            <field type="rte" localizable="true">
+                <name>main_content</name>
+                <label>主体内容</label>
+            </field>
+        </field-group>
+    </form>
+</content-type>

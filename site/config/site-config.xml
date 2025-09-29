@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site-config>
+    <languages>
+        <language>
+            <code id="en">English</code>
+            <default>true</default>
+        </language>
+        <language>
+            <code id="zh-CN">简体中文</code>
+            <default>false</default>
+        </language>
+    </languages>
+
+    </site-config>
